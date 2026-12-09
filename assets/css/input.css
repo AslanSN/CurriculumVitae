@@ -278,9 +278,9 @@
   --color-base-900: #fefcf8; /* cards / panels — warm ivory, floats above the page (never pure white) */
   --color-base-800: #efe9de; /* inset / hover — one step deeper */
 
-  /* Single signal accent — deep teal. AA as text on the page (5.0:1) and as a
+  /* Single signal accent — deep teal. AAA as text on the page (8.2:1) and as a
      button fill under near-white text; same hue family as the aqua shirt. */
-  --color-accent: #0e7490;
+  --color-accent: #164e63;
 
   /* Hairlines & faint fills come from `white/N` (color-mix over --color-white).
      Re-point white to a warm near-black so those overlays become subtle

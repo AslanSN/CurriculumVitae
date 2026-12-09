@@ -157,7 +157,7 @@ var (
 	memorizameArtEN = artifactProse{
 		Eyebrow:      "Design engineering · open source",
 		Tagline:      "A spaced-repetition study app I designed and built end to end — brand, design system and interface, grounded in the science of learning.",
-		Lead:         "The product I did this design work in is private, so I rebuilt it as an open, installable demo you can actually use — seeded with public-domain content. Every surface is mine: the two-tone logo, a tokenised light/dark design system (WCAG-AA / APCA-checked colour, three typefaces chosen for reading science), a trilingual UI and a real SM-2 scheduler. Held to the same senior bar as the rest — a design-token contract test and an axe-core accessibility gate fail the build on any regression.",
+		Lead:         "The product I did this design work in is private, so I rebuilt it as an open, installable demo you can actually use — seeded with public-domain content. Every surface is mine: the two-tone logo, a tokenised light/dark design system (WCAG-AA / APCA-checked colour, three typefaces chosen for reading science), a trilingual UI and a real SM-2 scheduler. Held to the same bar as the rest — a design-token contract test and an axe-core accessibility gate fail the build on any regression.",
 		VideoAlt:     "Live embedded demo of Memorízame, a spaced-repetition study PWA",
 		VideoCaption: "Live and interactive — three modes (study, review, test), a real SM-2 scheduler, trilingual UI in light and dark. Try it right here.",
 		Highlights: []string{
@@ -171,7 +171,7 @@ var (
 	memorizameArtES = artifactProse{
 		Eyebrow:      "Ingeniería de diseño · código abierto",
 		Tagline:      "Una app de estudio por repetición espaciada que diseñé y construí de punta a punta — marca, design system e interfaz, fundamentados en la ciencia del aprendizaje.",
-		Lead:         "El producto donde hice este trabajo de diseño es privado, así que lo reconstruí como una demo abierta e instalable que puedes usar de verdad — con contenido de dominio público. Cada superficie es mía: el logo de dos tonos, un design system tokenizado claro/oscuro (color verificado WCAG-AA / APCA, tres tipografías elegidas por la ciencia de la lectura), una interfaz trilingüe y un planificador SM-2 real. Al mismo nivel senior que el resto — un test de contrato de design tokens y un gate de accesibilidad (axe-core) rompen el build ante cualquier regresión.",
+		Lead:         "El producto donde hice este trabajo de diseño es privado, así que lo reconstruí como una demo abierta e instalable que puedes usar de verdad — con contenido de dominio público. Cada superficie es mía: el logo de dos tonos, un design system tokenizado claro/oscuro (color verificado WCAG-AA / APCA, tres tipografías elegidas por la ciencia de la lectura), una interfaz trilingüe y un planificador SM-2 real. Al mismo nivel que el resto — un test de contrato de design tokens y un gate de accesibilidad (axe-core) rompen el build ante cualquier regresión.",
 		VideoAlt:     "Demo embebido en vivo de Memorízame, una PWA de estudio por repetición espaciada",
 		VideoCaption: "En vivo e interactivo — tres modos (estudiar, repasar, test), un planificador SM-2 real, interfaz trilingüe en claro y oscuro. Pruébalo aquí mismo.",
 		Highlights: []string{
@@ -185,7 +185,7 @@ var (
 	memorizameArtFR = artifactProse{
 		Eyebrow:      "Ingénierie du design · open source",
 		Tagline:      "Une app d'étude en répétition espacée que j'ai conçue et construite de bout en bout — identité, design system et interface, fondés sur la science de l'apprentissage.",
-		Lead:         "Le produit où j'ai réalisé ce travail de design est privé ; je l'ai donc reconstruit en une démo ouverte et installable, réellement utilisable — avec du contenu du domaine public. Chaque surface est de moi : le logo bicolore, un design system tokenisé clair/sombre (couleurs vérifiées WCAG-AA / APCA, trois typographies choisies selon la science de la lecture), une interface trilingue et un vrai planificateur SM-2. Tenu au même niveau senior que le reste — un test de contrat de design tokens et un gate d'accessibilité (axe-core) cassent le build à la moindre régression.",
+		Lead:         "Le produit où j'ai réalisé ce travail de design est privé ; je l'ai donc reconstruit en une démo ouverte et installable, réellement utilisable — avec du contenu du domaine public. Chaque surface est de moi : le logo bicolore, un design system tokenisé clair/sombre (couleurs vérifiées WCAG-AA / APCA, trois typographies choisies selon la science de la lecture), une interface trilingue et un vrai planificateur SM-2. Tenu au même niveau que le reste — un test de contrat de design tokens et un gate d'accessibilité (axe-core) cassent le build à la moindre régression.",
 		VideoAlt:     "Démo intégrée en direct de Memorízame, une PWA d'étude en répétition espacée",
 		VideoCaption: "En direct et interactif — trois modes (étudier, réviser, test), un vrai planificateur SM-2, interface trilingue en clair et sombre. Essayez-le ici.",
 		Highlights: []string{

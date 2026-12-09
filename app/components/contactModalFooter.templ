@@ -49,7 +49,7 @@ func formatMessageURL(params formatMessageURLParams) templ.SafeURL {
 
 // mailtoURL builds a localized mailto: link with a pre-filled subject and body.
 func mailtoURL(d i18n.Dict) templ.SafeURL {
-	return templ.SafeURL("mailto:aslan.staub@pm.me?subject=" +
+	return templ.SafeURL("mailto:aslan.staub@protonmail.com?subject=" +
 		url.QueryEscape(d.ContactSubject) + "&body=" + url.QueryEscape(d.ContactMessage))
 }
 

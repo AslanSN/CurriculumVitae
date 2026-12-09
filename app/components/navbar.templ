@@ -65,7 +65,7 @@ templ NavBar() {
 // since it sits at the right of the navbar.
 templ LanguageSwitcher(current i18n.Locale, d i18n.Dict) {
 	<div class="dropdown">
-		<button type="button" popovertarget="languageMenu" aria-label={ d.Language } class="dropdown-trigger btn-ghost-e cursor-pointer whitespace-nowrap font-mono text-sm uppercase tracking-wider">
+		<button type="button" popovertarget="languageMenu" aria-label={ d.Language + ": " + current.Short() } class="dropdown-trigger btn-ghost-e cursor-pointer whitespace-nowrap font-mono text-sm uppercase tracking-wider">
 			<span>{ current.Short() }</span>
 			<span class="dropdown-chevron">
 				@icons.DropdownIcon("currentColor")
