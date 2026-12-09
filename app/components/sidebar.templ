@@ -7,15 +7,20 @@ import (
 )
 
 // Sidebar is the mobile navigation drawer (CSS-only open/close via a peer
-// checkbox; tapping a link or the overlay closes it).
+// checkbox; tapping a link or the overlay closes it). Wrapped in a named <nav>
+// so the drawer toggle sits inside a landmark (axe "region"); the inner link
+// list is a plain <div> to avoid nesting navs.
 templ Sidebar() {
+	<nav aria-label={ i18n.T(ctx).MobileMenu }>
 	<input id="drawer" type="checkbox" class="peer sr-only" aria-label={ i18n.T(ctx).OpenMenu }/>
 	<label
 		for="drawer"
-		aria-label={ i18n.T(ctx).OpenMenu }
 		class={ "fixed bottom-6 right-6 z-30 flex h-12 w-12 items-center justify-center rounded-full border border-white/10 bg-base-900 text-zinc-100 shadow-lg", drawerVisibility(i18n.FromContext(ctx)) }
 	>
-		@icons.MenuIcon()
+		<span aria-hidden="true">
+			@icons.MenuIcon()
+		</span>
+		<span class="sr-only">{ i18n.T(ctx).OpenMenu }</span>
 	</label>
 	<label for="drawer" class={ "fixed inset-0 z-30 hidden bg-black/60 peer-checked:block", drawerVisibility(i18n.FromContext(ctx)) }></label>
 	<aside class={ "fixed inset-y-0 left-0 z-40 flex w-72 -translate-x-full flex-col gap-6 overflow-y-auto border-r border-white/10 bg-base-900 p-6 transition-transform duration-300 peer-checked:translate-x-0 motion-reduce:transition-none", drawerVisibility(i18n.FromContext(ctx)) }>
@@ -23,14 +28,14 @@ templ Sidebar() {
 			<img class="h-10 w-10 rounded-lg" src={ string(helpers.RepoURL + "/images/FaviconCV.webp") } alt=""/>
 			<span class="font-mono text-sm">Alan Staub Negro</span>
 		</div>
-		<nav class="flex flex-col gap-1">
+		<div class="flex flex-col gap-1">
 			<a class="navlink py-1" href="#hero" onclick="document.getElementById('drawer').checked=false">{ i18n.T(ctx).NavHome }</a>
 			<a class="navlink py-1" href="#aboutMe" onclick="document.getElementById('drawer').checked=false">{ i18n.T(ctx).SectionAbout }</a>
 			<a class="navlink py-1" href="#skills" onclick="document.getElementById('drawer').checked=false">{ i18n.T(ctx).SectionSkills }</a>
 			<a class="navlink py-1" href="#experience" onclick="document.getElementById('drawer').checked=false">{ i18n.T(ctx).SectionExperience }</a>
 			<a class="navlink py-1" href="#challenges" onclick="document.getElementById('drawer').checked=false">{ i18n.T(ctx).SectionChallenges }</a>
 				<a class="navlink py-1" href="#artifact" onclick="document.getElementById('drawer').checked=false">{ i18n.T(ctx).SectionArtifact }</a>
-		</nav>
+		</div>
 		<hr class="border-white/10"/>
 		<div>
 			<div class="mb-2 flex items-center justify-between gap-2">
@@ -70,4 +75,5 @@ templ Sidebar() {
 			<button type="button" class="btn-ghost-e w-full font-mono text-sm uppercase tracking-wider" onclick="document.getElementById('drawer').checked=false;document.getElementById('shareDlg').showModal()">{ i18n.T(ctx).Share }</button>
 		</div>
 	</aside>
+	</nav>
 }

@@ -36,8 +36,8 @@ const personLDJSON = `{
   "name": "Alan Staub Negro",
   "url": "https://aslansn-cv.vercel.app/",
   "image": "https://aslansn-cv.vercel.app/assets/images/AslanSNPhoto.webp",
-  "jobTitle": "Senior Full-Stack Engineer",
-  "email": "mailto:aslan.staub@pm.me",
+  "jobTitle": "AI-native Full-Stack Engineer",
+  "email": "mailto:aslan.staub@protonmail.com",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Palma de Mallorca",
@@ -97,6 +97,6 @@ const themeScriptTag = "<script>" + themeScript + "</script>"
 // same values output.css uses); component-level refinements are JS-only.
 const noscriptThemeTag = `<noscript><style>@media (prefers-color-scheme: light){:root{color-scheme:light;` +
 	`--color-base-950:#f6f2ea;--color-base-900:#fefcf8;--color-base-800:#efe9de;` +
-	`--color-accent:#0e7490;--color-white:#241f19;` +
+	`--color-accent:#164e63;--color-white:#241f19;` +
 	`--color-zinc-100:#1c1a17;--color-zinc-200:#2b2823;--color-zinc-300:#413d36;` +
 	`--color-zinc-400:#6b655b;--color-zinc-500:#736d63;}}</style></noscript>`

@@ -59,6 +59,7 @@ type Dict struct {
 	// Accessibility labels
 	Close       string
 	OpenMenu    string
+	MobileMenu  string
 	CopyPhone   string
 	CopyEmail   string
 	ThemeToggle string // theme toggle button aria-label
@@ -86,7 +87,7 @@ var dicts = map[Locale]Dict{
 		ContactMe:  "Contact me",
 		DownloadCV: "Download CV",
 
-		HeroRole:    "Senior Full-Stack Engineer",
+		HeroRole:    "AI-native Full-Stack Engineer",
 		HeroTagline: "AI-native · React / Next.js + .NET · platform",
 
 		ChallengesIntro:     "Company technical tests under a deadline — how I approach an unfamiliar problem, and the verdict each one earned.",
@@ -113,12 +114,13 @@ var dicts = map[Locale]Dict{
 
 		Close:       "Close",
 		OpenMenu:    "Open menu",
+		MobileMenu:  "Menu",
 		CopyPhone:   "Copy phone number",
 		CopyEmail:   "Copy email",
 		ThemeToggle: "Toggle theme",
 
-		MetaTitle:       "Alan Staub Negro — Senior Full-Stack Engineer (AI-native)",
-		MetaDescription: "Senior full-stack engineer (~5y): React 19 / Next.js + TypeScript on the front, real .NET / PostgreSQL on the back, AI-native (Claude Code, MCP). Trilingual, remote-first.",
+		MetaTitle:       "Alan Staub Negro — AI-native Full-Stack Engineer",
+		MetaDescription: "Full-stack engineer (~5y): React 19 / Next.js + TypeScript on the front, real .NET / PostgreSQL on the back, AI-native (Claude Code, MCP). Trilingual, remote-first.",
 	},
 
 	ES: {
@@ -137,7 +139,7 @@ var dicts = map[Locale]Dict{
 		ContactMe:  "Contáctame",
 		DownloadCV: "Descargar CV",
 
-		HeroRole:    "Ingeniero Full-Stack Senior",
+		HeroRole:    "Ingeniero Full-Stack AI-native",
 		HeroTagline: "AI-native · React / Next.js + .NET · plataforma",
 
 		ChallengesIntro:     "Pruebas técnicas de empresa contra reloj — cómo abordo un problema desconocido, y el veredicto que se llevó cada una.",
@@ -164,12 +166,13 @@ var dicts = map[Locale]Dict{
 
 		Close:       "Cerrar",
 		OpenMenu:    "Abrir menú",
+		MobileMenu:  "Menú",
 		CopyPhone:   "Copiar número de teléfono",
 		CopyEmail:   "Copiar correo",
 		ThemeToggle: "Cambiar tema",
 
-		MetaTitle:       "Alan Staub Negro — Ingeniero Full-Stack Senior (AI-native)",
-		MetaDescription: "Ingeniero full-stack senior (~5 años): React 19 / Next.js + TypeScript en el front, .NET / PostgreSQL real en el back, AI-native (Claude Code, MCP). Trilingüe, remote-first.",
+		MetaTitle:       "Alan Staub Negro — Ingeniero Full-Stack AI-native",
+		MetaDescription: "Ingeniero full-stack (~5 años): React 19 / Next.js + TypeScript en el front, .NET / PostgreSQL real en el back, AI-native (Claude Code, MCP). Trilingüe, remote-first.",
 	},
 
 	FR: {
@@ -188,7 +191,7 @@ var dicts = map[Locale]Dict{
 		ContactMe:  "Me contacter",
 		DownloadCV: "Télécharger le CV",
 
-		HeroRole:    "Ingénieur Full-Stack Senior",
+		HeroRole:    "Ingénieur Full-Stack AI-native",
 		HeroTagline: "AI-native · React / Next.js + .NET · plateforme",
 
 		ChallengesIntro:     "Tests techniques d'entreprise sous contrainte de délai — comment j'aborde un problème inconnu, et le verdict obtenu pour chacun.",
@@ -215,12 +218,13 @@ var dicts = map[Locale]Dict{
 
 		Close:       "Fermer",
 		OpenMenu:    "Ouvrir le menu",
+		MobileMenu:  "Menu",
 		CopyPhone:   "Copier le numéro de téléphone",
 		CopyEmail:   "Copier l'e-mail",
 		ThemeToggle: "Changer de thème",
 
-		MetaTitle:       "Alan Staub Negro — Ingénieur Full-Stack Senior (AI-native)",
-		MetaDescription: "Ingénieur full-stack senior (~5 ans) : React 19 / Next.js + TypeScript côté front, .NET / PostgreSQL réel côté back, AI-native (Claude Code, MCP). Trilingue, remote-first.",
+		MetaTitle:       "Alan Staub Negro — Ingénieur Full-Stack AI-native",
+		MetaDescription: "Ingénieur full-stack (~5 ans) : React 19 / Next.js + TypeScript côté front, .NET / PostgreSQL réel côté back, AI-native (Claude Code, MCP). Trilingue, remote-first.",
 	},
 }
 
